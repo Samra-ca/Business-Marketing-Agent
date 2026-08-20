@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.venv/
+venv/
+env/
+ENV/
+
+# Environment / Secrets
+.env
+.env.local
+.env.*.local
+!frontend/.env.example
+*.service-account.json
+serviceAccountKey.json
+
+# Node
+node_modules/
+dist/
+build/
+coverage/
+npm-debug.log*
+package-lock.json
+frontend/.env
+frontend/.env.local
+
+# Backend runtime data
+backend/data/*.json
+backend/data/*.log
+backend/uploads/
+
+# Logs
+*.log
+*.log-*
+uvicorn*.log
+uv*.log
+vite*.log
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test / tooling
+.pytest_cache/
+.coverage
+htmlcov/
