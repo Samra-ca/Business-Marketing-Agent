@@ -9,21 +9,7 @@ their digital marketing with a single AI assistant.
 
 ## 🛠️ Built With
 
-<!-- Frontend -->
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" />
-
-<!-- Backend -->
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Uvicorn-1F2937?style=for-the-badge&logo=gunicorn&logoColor=white" />
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase_Admin-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/dotenv-ECD53F?style=for-the-badge&logo=dotenv&logoColor=black" />
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-6-CA4245?logo=react-router&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-10-FFCA28?logo=firebase&logoColor=black) ![Chart.js](https://img.shields.io/badge/Chart.js-4-FF6384?logo=chartdotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white) ![Uvicorn](https://img.shields.io/badge/Uvicorn-0.30-1F2937?logo=gunicorn&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-2.8-E92063?logo=pydantic&logoColor=white) ![Firebase Admin](https://img.shields.io/badge/Firebase_Admin-6.5-FFCA28?logo=firebase&logoColor=black) ![Gemini](https://img.shields.io/badge/Gemini-1.0-8E75B2?logo=googlegemini&logoColor=white) ![dotenv](https://img.shields.io/badge/dotenv-1.0-ECD53F?logo=dotenv&logoColor=black)
 
 > **Backend** — Python 🐍 · FastAPI 🚀 · Uvicorn ⚡ · Pydantic ✅ · Firebase Admin 🔥 · Gemini ✨ · python-dotenv 🧪
 >
